@@ -3,6 +3,7 @@
 🚀 **DevOps Engineer | AWS Cloud Specialist | Automation Enthusiast**  
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-imrankhan.online-2ea44f?logo=google-chrome)](https://imrankhan.online)  
+[![DQL Project](https://img.shields.io/badge/DQL%20App-Live%20Demo-green?logo=vercel)](https://dql.vercel.app)  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/your-linkedin)  
 [![GitHub Followers](https://img.shields.io/github/followers/imrankhanmohammad257?style=social)](https://github.com/imrankhanmohammad257)  
 
