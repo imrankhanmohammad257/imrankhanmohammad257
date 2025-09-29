@@ -11,7 +11,7 @@
 ## 🔧 Tech Stack  
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,linux,bash,git,github,jenkins,terraform,ansible,docker,kubernetes,python&perline=6" />
+  <img src="https://skillicons.dev/icons?i=aws,linux,bash,git,github,jenkins,terraform,ansible,docker,kubernetes,python,nextjs,react&perline=6" />
 </p>  
 
 ---
@@ -21,7 +21,7 @@
 - ☁️ **Cloud Infrastructure** → AWS (EC2, S3, IAM, VPC, Lambda)  
 - 🔧 **CI/CD Automation** → Jenkins Pipelines, GitHub Actions  
 - 📦 **Infrastructure as Code** → Terraform, Ansible  
-- 🐳 **Containerization** → Docker, Kubernetes, Helm  
+- 🐳 **Containerization & Orchestration** → Docker, Kubernetes, Helm  
 - 🐧 **Linux & Scripting** → Bash, Python automation  
 - 📊 **Monitoring & Logging** → CloudWatch, Prometheus (basics)  
 
@@ -29,9 +29,13 @@
 
 ## 🌟 Featured Projects  
 
+🔹 [**DQL – DevOps & Cloud Learning**](https://github.com/imrankhanmohammad257/dql)  
+📂 Tech Stack: **Next.js, TailwindCSS, Terraform, Jenkins, Docker, K8s, AWS**  
+🎯 A web app with **DevOps Interview Q&A**, organized by topics (Terraform, Jenkins, Docker, AWS, etc.).  
+👉 Recruiter-friendly project to showcase **automation + frontend skills**.  
+
 🔹 [**imrankhan.online**](https://imrankhan.online) → My portfolio website  
 🔹 [**DevOps Challenges**](https://github.com/imrankhanmohammad257/automation-scripts) → AWS, Jenkins, Terraform, Docker, K8s automation tasks  
-🔹 More projects coming soon...  
 
 ---
 
@@ -43,4 +47,4 @@
 
 ---
 
-⭐ *Looking for opportunities as a DevOps Engineer (AWS/Cloud/Automation).*  
+⭐ *Open to opportunities as a DevOps Engineer (AWS | Cloud | Automation).*  
